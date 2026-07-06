@@ -1,0 +1,344 @@
+.dashboard-page {
+  background: var(--bg-primary);
+  color: var(--text-primary);
+  padding: 40px 5% 80px 5%;
+  font-family: var(--font-body);
+}
+
+/* Loading & Error States */
+.dashboard-loading {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 70vh;
+  gap: 20px;
+}
+
+.spinner {
+  width: 50px;
+  height: 50px;
+  border: 4px solid var(--bg-secondary);
+  border-top-color: var(--accent-gold);
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+
+.dashboard-error {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 70vh;
+  padding: 20px;
+}
+
+.error-card {
+  background: var(--bg-secondary);
+  border: 1px solid rgba(255, 61, 113, 0.2);
+  border-radius: 12px;
+  padding: 40px;
+  text-align: center;
+  max-width: 450px;
+  box-shadow: 0 8px 30px var(--glass-shadow);
+}
+
+.error-icon {
+  font-size: 3.5rem;
+  display: block;
+  margin-bottom: 15px;
+}
+
+.error-card h3 {
+  font-family: var(--font-heading);
+  font-size: 2rem;
+  color: var(--accent-red);
+  margin-bottom: 10px;
+}
+
+.error-card p {
+  font-size: 1.4rem;
+  color: var(--text-secondary);
+  line-height: 1.5;
+  margin-bottom: 25px;
+}
+
+.btn-retry {
+  background: var(--accent-red);
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 1.4rem;
+  transition: opacity 0.3s;
+}
+
+.btn-retry:hover {
+  opacity: 0.9;
+}
+
+/* Header */
+.dashboard-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  background: var(--bg-secondary);
+  border: 1px solid var(--glass-border);
+  padding: 30px 40px;
+  border-radius: 12px;
+  margin-bottom: 40px;
+  box-shadow: 0 4px 20px var(--glass-shadow);
+}
+
+.user-badge {
+  background: rgba(240, 185, 11, 0.15);
+  color: var(--accent-gold);
+  font-size: 1.1rem;
+  font-weight: 700;
+  padding: 4px 10px;
+  border-radius: 4px;
+  letter-spacing: 0.5px;
+  display: inline-block;
+  margin-bottom: 10px;
+}
+
+.welcome-block h1 {
+  font-family: var(--font-heading);
+  font-size: 2.8rem;
+  font-weight: 800;
+}
+
+.welcome-block p {
+  font-size: 1.4rem;
+  color: var(--text-secondary);
+  margin-top: 4px;
+}
+
+.compliance-tag span {
+  font-size: 1.3rem;
+  color: var(--text-secondary);
+}
+
+/* Common Section Headers */
+.section-line {
+  display: block;
+  width: 40px;
+  height: 3px;
+  background: var(--accent-gold);
+  margin: 10px 0 25px 0;
+  border-radius: 1.5px;
+}
+
+.dashboard-page h2 {
+  font-family: var(--font-heading);
+  font-size: 2.2rem;
+  font-weight: 700;
+}
+
+/* Indices Outlook */
+.indices-outlook {
+  margin-bottom: 45px;
+}
+
+.outlook-cards {
+  display: flex;
+  gap: 20px;
+}
+
+.outlook-card {
+  flex: 1;
+  background: var(--bg-secondary);
+  border: 1px solid var(--glass-border);
+  border-radius: 10px;
+  padding: 25px;
+  box-shadow: 0 4px 15px var(--glass-shadow);
+}
+
+.outlook-card h3 {
+  font-family: var(--font-heading);
+  font-size: 1.6rem;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.outlook-card.nifty h3 {
+  color: var(--accent-gold);
+}
+
+.outlook-card.banknifty h3 {
+  color: #38BDF8; /* light blue */
+}
+
+.outlook-card p {
+  font-size: 1.4rem;
+  color: var(--text-secondary);
+  line-height: 1.6;
+}
+
+/* Tables Layout */
+.active-recommendations,
+.performance-history {
+  margin-bottom: 45px;
+}
+
+.calls-table-wrap,
+.history-table-wrap {
+  border: 1px solid var(--glass-border);
+  border-radius: 10px;
+  background: var(--bg-secondary);
+  overflow-x: auto;
+  box-shadow: 0 4px 15px var(--glass-shadow);
+}
+
+.calls-table,
+.history-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+  font-size: 1.4rem;
+  white-space: nowrap;
+}
+
+.calls-table th,
+.history-table th {
+  background: var(--bg-tertiary);
+  color: var(--text-primary);
+  font-weight: 700;
+  padding: 16px 20px;
+  border-bottom: 1px solid var(--glass-border);
+  font-family: var(--font-heading);
+}
+
+.calls-table td,
+.history-table td {
+  padding: 16px 20px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.04);
+  color: var(--text-secondary);
+}
+
+.calls-table tr:last-child td,
+.history-table tr:last-child td {
+  border-bottom: none;
+}
+
+.calls-table tr:hover td,
+.history-table tr:hover td {
+  background: rgba(255, 255, 255, 0.01);
+  color: var(--text-primary);
+}
+
+.symbol-cell {
+  color: var(--text-primary) !important;
+  font-weight: 600;
+}
+
+.note-cell {
+  max-width: 300px;
+  white-space: normal;
+  line-height: 1.4;
+  font-size: 1.3rem;
+}
+
+/* Badges */
+.action-badge {
+  display: inline-block;
+  font-weight: 800;
+  padding: 4px 12px;
+  border-radius: 4px;
+  font-size: 1.2rem;
+  letter-spacing: 0.5px;
+}
+
+.action-badge.buy {
+  background: rgba(0, 230, 118, 0.15);
+  color: var(--accent-green);
+  border: 1px solid rgba(0, 230, 118, 0.2);
+}
+
+.action-badge.sell {
+  background: rgba(255, 61, 113, 0.15);
+  color: var(--accent-red);
+  border: 1px solid rgba(255, 61, 113, 0.2);
+}
+
+.action-badge.sm {
+  padding: 2px 8px;
+  font-size: 1.1rem;
+}
+
+.pulse-dot {
+  display: inline-block;
+  width: 8px;
+  height: 8px;
+  background: var(--accent-green);
+  border-radius: 50%;
+  margin-right: 6px;
+  animation: pulse 1.5s infinite;
+}
+
+@keyframes pulse {
+  0% { transform: scale(0.9); opacity: 0.6; }
+  50% { transform: scale(1.2); opacity: 1; }
+  100% { transform: scale(0.9); opacity: 0.6; }
+}
+
+.green-text {
+  color: var(--accent-green) !important;
+}
+
+.red-text {
+  color: var(--accent-red) !important;
+}
+
+.font-bold {
+  font-weight: 700;
+}
+
+.result-cell {
+  color: var(--text-primary) !important;
+}
+
+/* Guidelines Box */
+.dashboard-guidelines {
+  margin-top: 50px;
+}
+
+.guidelines-card {
+  background: rgba(240, 185, 11, 0.03);
+  border: 1px solid rgba(240, 185, 11, 0.15);
+  border-radius: 8px;
+  padding: 25px;
+}
+
+.guidelines-card h3 {
+  font-family: var(--font-heading);
+  font-size: 1.6rem;
+  font-weight: 700;
+  color: var(--accent-gold);
+  margin-bottom: 8px;
+}
+
+.guidelines-card p {
+  font-size: 1.4rem;
+  color: var(--text-secondary);
+  line-height: 1.6;
+  margin: 0;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .dashboard-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 20px;
+    padding: 25px;
+  }
+  .outlook-cards {
+    flex-direction: column;
+  }
+}

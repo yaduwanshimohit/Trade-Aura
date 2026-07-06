@@ -1,0 +1,153 @@
+.services {
+  padding: 60px 10%;
+  background: #fff;
+  text-align: center;
+}
+
+.services-header {
+  margin-bottom: 40px;
+}
+
+.services-header .tagline {
+  color: #6a6a8b;
+  font-size: 14px;
+  letter-spacing: 1px;
+}
+
+.services-header h2 {
+  font-size: 32px;
+  margin: 10px 0;
+  font-weight: bold;
+  color: #222;
+}
+
+.services-header p {
+  max-width: 650px;
+  margin: 0 auto 20px auto;
+  color: #555;
+  font-size: 16px;
+}
+
+.view-btn {
+  background: linear-gradient(to right, #4a148c, #1976d2);
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 25px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: 0.3s;
+}
+
+.view-btn:hover {
+  opacity: 0.9;
+}
+
+.services-cards {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  flex-wrap: wrap;
+}
+
+.card {
+  background: #f9fbff;
+  border-radius: 10px;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+  overflow: hidden;
+  width: 300px;
+  text-align: left;
+  transition: transform 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+.card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+
+.card-body {
+  padding: 20px;
+}
+
+.card-body h3 {
+  font-size: 20px;
+  margin-bottom: 10px;
+  color: #222;
+}
+
+.card-body p {
+  font-size: 15px;
+  color: #666;
+  margin-bottom: 15px;
+}
+
+.read-more {
+  text-decoration: none;
+  color: #7b1fa2;
+  font-weight: bold;
+  font-size: 14px;
+}
+.read-more:hover {
+  text-decoration: underline;
+}
+
+
+.testimonial {
+  padding: 80px 10%;
+  background: #f9f9ff; /* light greyish background */
+  text-align: center;
+}
+
+.testimonial-header {
+  margin-bottom: 30px;
+}
+
+.testimonial-header .tagline {
+  font-size: 14px;
+  font-weight: 500;
+  color: #0a3d91; /* dark blue */
+  display: inline-block;
+  margin-bottom: 10px;
+}
+
+.testimonial-header h2 {
+  font-size: 32px;
+  font-weight: bold;
+  color: #222;
+}
+
+.testimonial-content {
+  max-width: 650px;
+  margin: 0 auto;
+  font-size: 16px;
+  color: #444;
+}
+
+.testimonial-content .quote {
+  display: block;
+  font-style: italic;
+  font-size: 18px;
+  margin-bottom: 15px;
+  color: #333;
+  position: relative;
+}
+
+.testimonial-content .quote::before {
+  content: "“";
+  font-size: 40px;
+  color: #d6e4f5;
+  position: absolute;
+  left: -25px;
+  top: -10px;
+}
+
+.testimonial-content p {
+  font-size: 15px;
+  line-height: 1.6;
+  color: #555;
+}

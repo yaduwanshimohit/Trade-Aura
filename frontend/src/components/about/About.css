@@ -1,0 +1,59 @@
+.about {
+  padding: 80px 40px;
+  background: #fff;
+}
+
+.about-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 50px;
+  flex-wrap: wrap;
+}
+
+.about-text {
+  flex: 1;
+  max-width: 600px;
+}
+
+.about h2 {
+  font-size: 2.2rem;
+  color: #2E86C1;
+  margin-bottom: 20px;
+}
+
+.about p {
+  font-size: 1rem;
+  color: #444;
+  line-height: 1.6;
+  margin-bottom: 20px;
+}
+
+.credentials h3,
+.team h3 {
+  font-size: 1.4rem;
+  margin-bottom: 10px;
+  color: #1B4F72;
+}
+
+.credentials ul {
+  list-style: none;
+  padding: 0;
+}
+
+.credentials li {
+  font-size: 1rem;
+  color: #333;
+  margin-bottom: 8px;
+}
+
+.team p {
+  font-size: 1rem;
+  color: #555;
+}
+
+.about-image img {
+  width: 300px;
+  border-radius: 15px;
+  box-shadow: 0 4px 14px rgba(0,0,0,0.1);
+}

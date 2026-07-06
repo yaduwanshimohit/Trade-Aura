@@ -1,0 +1,44 @@
+.pricing-section {
+  text-align: center;
+  padding: 60px 20px;
+  background: #f8f9fa;
+}
+
+.pricing-container {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.plan-card {
+  background: #fff;
+  border: 1px solid #ddd;
+  padding: 25px;
+  border-radius: 10px;
+  width: 280px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  transition: transform 0.2s ease;
+}
+
+.plan-card:hover {
+  transform: scale(1.05);
+}
+
+.plan-card h3 {
+  color: #2E86C1;
+}
+
+.plan-card button {
+  margin-top: 15px;
+  padding: 10px 18px;
+  border: none;
+  border-radius: 6px;
+  background: #2E86C1;
+  color: white;
+  cursor: pointer;
+}
+
+.plan-card button:hover {
+  background: #1A5276;
+}
