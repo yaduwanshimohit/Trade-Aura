@@ -21,42 +21,41 @@ export default function InquiriesPage() {
 
   const navigate = useNavigate();
 
-  // Fetch Inquiries
-  const fetchInquiries = async () => {
-    const token = localStorage.getItem("token");
-
-    if (!token) {
-      navigate("/login");
-      return;
-    }
-
-    try {
-      const response = await fetch("http://localhost:5000/api/inquiries", {
-        method: "GET",
-        headers: {
-          "Authorization": `Bearer ${token}`,
-          "Content-Type": "application/json"
-        }
-      });
-
-      const result = await response.json();
-
-      if (response.ok && result.success) {
-        setInquiries(result.data || []);
-        setLoading(false);
-      } else {
-        localStorage.removeItem("token");
-        localStorage.removeItem("user");
-        navigate("/login");
-      }
-    } catch (err) {
-      console.error("Error fetching inquiries:", err);
-      setError("Unable to connect to the backend server. Please verify the API backend is running on port 5000.");
-      setLoading(false);
-    }
-  };
-
   useEffect(() => {
+    const fetchInquiries = async () => {
+      const token = localStorage.getItem("token");
+
+      if (!token) {
+        navigate("/login");
+        return;
+      }
+
+      try {
+        const response = await fetch("http://localhost:5000/api/inquiries", {
+          method: "GET",
+          headers: {
+            "Authorization": `Bearer ${token}`,
+            "Content-Type": "application/json"
+          }
+        });
+
+        const result = await response.json();
+
+        if (response.ok && result.success) {
+          setInquiries(result.data || []);
+          setLoading(false);
+        } else {
+          localStorage.removeItem("token");
+          localStorage.removeItem("user");
+          navigate("/login");
+        }
+      } catch (err) {
+        console.error("Error fetching inquiries:", err);
+        setError("Unable to connect to the backend server. Please verify the API backend is running on port 5000.");
+        setLoading(false);
+      }
+    };
+
     fetchInquiries();
   }, [navigate]);
 
